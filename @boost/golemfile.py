@@ -147,7 +147,7 @@ def script(ctx):
     # this recipe does not supply, so it builds for x86 only.
     opt_arch = "address-model=" + ("64" if ctx.get_arch() == "x86_64" else "32")
 
-    opt_runtime = "runtime-link=" + ctx.runtime()
+    opt_runtime = "runtime-link=" + ctx.runtime_link()
     opt_link = "link=" + ctx.link()
 
     opt_libs = []
